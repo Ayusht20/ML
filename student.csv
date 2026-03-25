@@ -1,0 +1,16 @@
+Hours_Studied,Attendance,Previous_Score,Final_Result
+1,60,40,Fail
+2,65,45,Fail
+3,70,50,Pass
+4,75,55,Pass
+5,80,60,Pass
+6,85,65,Pass
+7,90,70,Pass
+8,95,75,Pass
+2,50,30,Fail
+3,55,35,Fail
+4,60,40,Pass
+5,65,45,Pass
+6,70,50,Pass
+7,75,55,Pass
+8,80,60,Pass
